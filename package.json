@@ -1,0 +1,58 @@
+{
+  "name": "myprojectstats",
+  "version": "1.0.0",
+  "description": "npm & GitHub stats for your projects - CLI + API",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "myprojectstats": "dist/index.js",
+    "mps": "dist/index.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "stats": "tsx src/index.ts",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "npm",
+    "github",
+    "stats",
+    "analytics",
+    "cli",
+    "api",
+    "downloads",
+    "stars",
+    "packages",
+    "projects",
+    "metrics",
+    "dashboard"
+  ],
+  "author": "Tim Carter Clausen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheDecipherist/myprojectstats.git"
+  },
+  "homepage": "https://myprojectstats.com",
+  "bugs": {
+    "url": "https://github.com/TheDecipherist/myprojectstats/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
